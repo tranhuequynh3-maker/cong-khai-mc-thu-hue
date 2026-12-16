@@ -24,9 +24,9 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
 
       # chọn thumb tiêu đề bắt đầu
-      SEQ_BASE_RUN: "58"
-      TITLE_START: "53"
-      THUMB_START: "53"
+      SEQ_BASE_RUN: "100"
+      TITLE_START: "95"
+      THUMB_START: "1"
 
       # công tắc chọn poll hoặc cloudflare
       IMG_PROVIDER: cloudflare
